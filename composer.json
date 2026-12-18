@@ -48,6 +48,11 @@
         "allow-plugins": false
     },
     "replace": {
-        "netgen/open-graph-bundle": "*"
+        "netgen/open-graph-bundle": "self.version"
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-ibexa6": "5.0.x-dev"
+        }
     }
 }
