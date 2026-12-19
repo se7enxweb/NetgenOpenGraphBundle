@@ -63,7 +63,7 @@ final class NetgenOpenGraphExtensionTwigTest extends IntegrationTestCase
         $this->runtime = new NetgenOpenGraphRuntime($this->collector, $this->renderer, $this->logger);
     }
 
-    protected function getFixturesDir(): string
+    protected static function getFixturesDirectory(): string
     {
         return __DIR__ . '/_fixtures/';
     }
