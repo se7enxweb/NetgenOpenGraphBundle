@@ -19,11 +19,11 @@
     ],
     "require": {
         "php": ">=8.4",
-        "ibexa/core": "~6.0.x-dev",
+        "ibexa/core": "^6.0",
         "twig/twig": "^3.0"
     },
     "require-dev": {
-        "ibexa/fieldtype-richtext": "~6.0.x-dev",
+        "ibexa/fieldtype-richtext": "^6.0",
         "phpunit/phpunit": "^10.0",
         "matthiasnoback/symfony-config-test": "^6.0",
         "matthiasnoback/symfony-dependency-injection-test": "^6.0"
