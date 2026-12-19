@@ -41,7 +41,7 @@ final class NetgenOpenGraphExtension extends Extension
         $processor = new ConfigurationProcessor($container, 'netgen_open_graph');
         $processor->mapConfig(
             $config,
-            static function ($scopeSettings, $currentScope, ContextualizerInterface $contextualizer) {
+            static function ($scopeSettings, $currentScope, ContextualizerInterface $contextualizer): void {
                 foreach ($scopeSettings as $key => $value) {
                     $contextualizer->setContextualParameter($key, $currentScope, $value);
                 }
