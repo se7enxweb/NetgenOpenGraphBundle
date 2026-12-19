@@ -19,11 +19,11 @@
     ],
     "require": {
         "php": ">=8.4",
-        "ibexa/core": "^6.0",
+        "se7enxweb/exponential-platform-dxp-core": "^6.0.0.2",
         "twig/twig": "^3.0"
     },
     "require-dev": {
-        "ibexa/fieldtype-richtext": "^6.0",
+        "se7enxweb/fieldtype-richtext": "^6.0.0.1",
         "phpunit/phpunit": "^10.0",
         "matthiasnoback/symfony-config-test": "^6.0",
         "matthiasnoback/symfony-dependency-injection-test": "^6.0"
