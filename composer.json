@@ -23,6 +23,7 @@
         "twig/twig": "^3.0"
     },
     "require-dev": {
+        "se7enxweb/rest": "^5.0.11",
         "ibexa/fieldtype-richtext": "^5.0",
         "phpunit/phpunit": "^10.0",
         "matthiasnoback/symfony-config-test": "^6.0",
