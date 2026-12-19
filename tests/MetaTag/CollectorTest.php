@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Netgen\Bundle\OpenGraphBundle\Tests\MetaTag;
 
-use Ibexa\Bundle\Core\DependencyInjection\Configuration\ConfigResolver;
+use Ibexa\Contracts\Core\SiteAccess\ConfigResolverInterface;
 use Ibexa\Contracts\Core\Repository\Values\Content\ContentInfo;
 use Ibexa\Core\Repository\ContentTypeService;
 use Ibexa\Core\Repository\Values\Content\Content;
@@ -38,10 +38,7 @@ final class CollectorTest extends TestCase
             ->onlyMethods(['loadContentType'])
             ->getMock();
 
-        $this->config = $this->getMockBuilder(ConfigResolver::class)
-            ->disableOriginalConstructor()
-            ->onlyMethods(['hasParameter', 'getParameter'])
-            ->getMock();
+        $this->config = $this->createMock(ConfigResolverInterface::class);
 
         $this->collector = new Collector($this->registry, $this->contentTypeService, $this->config);
     }
