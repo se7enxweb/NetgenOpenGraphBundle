@@ -6,12 +6,11 @@ namespace Netgen\Bundle\OpenGraphBundle\Tests\DependencyInjection;
 
 use Matthias\SymfonyDependencyInjectionTest\PhpUnit\AbstractExtensionTestCase;
 use Netgen\Bundle\OpenGraphBundle\DependencyInjection\NetgenOpenGraphExtension;
+use PHPUnit\Framework\Attributes\DoesNotPerformAssertions;
 
 final class NetgenOpenGraphExtensionTest extends AbstractExtensionTestCase
 {
-    /**
-     * @doesNotPerformAssertions
-     */
+    #[DoesNotPerformAssertions]
     public function testItSetsValidContainerParameters(): void
     {
         $this->container->setParameter('ibexa.site_access.list', []);
@@ -42,7 +41,7 @@ final class NetgenOpenGraphExtensionTest extends AbstractExtensionTestCase
                                 ],
                             ],
                             [
-                                'handler' => 'field_type/ezstring',
+                                'handler' => 'field_type/ibexa_string',
                                 'tag' => 'og:title',
                                 'params' => [
                                     'one',
@@ -53,7 +52,7 @@ final class NetgenOpenGraphExtensionTest extends AbstractExtensionTestCase
                         ],
                         'content_type_two' => [
                             [
-                                'handler' => 'field_type/ezstring',
+                                'handler' => 'field_type/ibexa_string',
                                 'tag' => 'og:title',
                                 'params' => [
                                     'one',
@@ -74,7 +73,7 @@ final class NetgenOpenGraphExtensionTest extends AbstractExtensionTestCase
                             ],
                         ],
                         [
-                            'handler' => 'field_type/ezstring',
+                            'handler' => 'field_type/ibexa_string',
                             'tag' => 'og:title',
                             'params' => [
                                 'one',
