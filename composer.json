@@ -1,5 +1,5 @@
 {
-    "name": "netgen/open-graph-bundle",
+    "name": "se7enxweb/open-graph-bundle",
     "description": "Netgen Open Graph Bundle is an Ibexa Platform bundle that allows simple integration with Open Graph protocol.",
     "type": "ibexa-bundle",
     "keywords": [
@@ -21,6 +21,9 @@
         "php": "^8.3",
         "ibexa/core": "^5.0",
         "twig/twig": "^3.0"
+    },
+    "replace": {
+        "netgen/open-graph-bundle": "self.version"
     },
     "require-dev": {
         "ibexa/fieldtype-richtext": "^5.0",
@@ -49,7 +52,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "4.0.x-dev"
+            "dev-4.0": "4.0.x-dev"
         }
     }
 }
