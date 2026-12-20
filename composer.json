@@ -1,5 +1,5 @@
 {
-    "name": "netgen/open-graph-bundle",
+    "name": "se7enxweb/open-graph-bundle",
     "description": "Netgen Open Graph Bundle is an eZ Platform bundle that allows simple integration with Open Graph protocol.",
     "type": "ezplatform-bundle",
     "keywords": [
@@ -18,8 +18,12 @@
         }
     ],
     "require": {
+        "php": "^7.3 || ^8.0",
         "ezsystems/ezplatform-kernel": "^1.0",
         "twig/twig": "^3.0"
+    },
+    "replace": {
+        "netgen/open-graph-bundle": "self.version"
     },
     "require-dev": {
         "ezsystems/ezplatform-xmltext-fieldtype": "^2.0",
@@ -45,7 +49,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "2.0.x-dev"
+            "dev-2.x": "2.0.x-dev"
         }
     }
 }
