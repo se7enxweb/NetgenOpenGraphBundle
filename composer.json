@@ -19,14 +19,14 @@
     ],
     "require": {
         "php": "^8.3",
-        "ibexa/core": "^5.0",
+        "se7enxweb/exponential-platform-dxp-core": "^5.1.4",
         "twig/twig": "^3.0"
     },
     "replace": {
         "netgen/open-graph-bundle": "self.version"
     },
     "require-dev": {
-        "ibexa/fieldtype-richtext": "^5.0",
+        "se7enxweb/fieldtype-richtext": "^5.0.11.1",
         "phpunit/phpunit": "^10.0",
         "matthiasnoback/symfony-config-test": "^6.0",
         "matthiasnoback/symfony-dependency-injection-test": "^6.0"

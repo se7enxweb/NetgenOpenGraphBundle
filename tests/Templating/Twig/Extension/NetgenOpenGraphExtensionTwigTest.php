@@ -68,6 +68,11 @@ final class NetgenOpenGraphExtensionTwigTest extends IntegrationTestCase
         return __DIR__ . '/_fixtures/';
     }
 
+    protected static function getFixturesDirectory(): string
+    {
+        return __DIR__ . '/_fixtures/';
+    }
+
     protected function getExtensions(): array
     {
         return [$this->extension];
