@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Netgen\Bundle\OpenGraphBundle\Tests\Handler\FieldType;
 
+use eZ\Publish\Core\FieldType\XmlText\Value as XmlTextValue;
 use Ibexa\Contracts\Core\Repository\Exceptions\InvalidArgumentException;
 use Ibexa\Contracts\Core\Repository\Values\Content\Field;
 use Ibexa\Core\Helper\FieldHelper;
@@ -11,8 +12,12 @@ use Ibexa\Core\Repository\Values\Content\Content;
 use Ibexa\FieldTypeRichText\FieldType\RichText\Value;
 use Netgen\Bundle\OpenGraphBundle\Handler\FieldType\RichText;
 use Netgen\Bundle\OpenGraphBundle\Handler\HandlerInterface;
+use Netgen\Bundle\OpenGraphBundle\Tests\Stubs\XmlTextValue as XmlTextValueStub;
 use PHPUnit\Framework\MockObject\MockObject;
 use PHPUnit\Framework\TestCase;
+
+use function class_alias;
+use function class_exists;
 
 final class RichTextTest extends TestCase
 {
@@ -98,6 +103,22 @@ final class RichTextTest extends TestCase
             ->willReturn($this->field);
 
         $this->richText->getMetaTags('some_tag', ['some_value']);
+    }
+
+    public function testGettingTagsFromXmlText(): void
+    {
+        if (!class_exists(XmlTextValue::class)) {
+            class_alias(XmlTextValueStub::class, XmlTextValue::class);
+        }
+
+        $value = new XmlTextValue('<section><paragraph>A <strong>short</strong> intro</paragraph></section>');
+        $this->content->expects(self::once())
+            ->method('getField')
+            ->willReturn(new Field(['value' => $value, 'fieldDefIdentifier' => 'field']));
+
+        $items = $this->richText->getMetaTags('og:description', ['field']);
+
+        self::assertSame('A short intro', $items[0]->getTagValue());
     }
 
     public function testGettingTagsWithMultipleArgumentsInArray(): void
