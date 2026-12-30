@@ -25,3 +25,9 @@ To get started, read the docs available in `Resources/doc` folder inside the bun
 ## License
 
 This bundle is published under [GNU GPL v2 license](LICENSE).
+
+## Copyright
+
+Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
+
+The copyright notices of the original authors stay valid.
